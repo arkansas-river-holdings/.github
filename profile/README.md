@@ -8,11 +8,11 @@ We’re Beau and Heather, co-founders of an independent, self-funded software en
 
 ## Open-source Windows tools
 
-Beau hosts both MIT-licensed projects on his personal GitHub account.
+Arkansas River Holdings hosts Claude Session Dashboard. Beau hosts Image Studio on his personal GitHub account. Both projects use the MIT license.
 
-### [Claude Session Dashboard](https://github.com/Beaulewis1977/claude-session-dashboard)
+### [Claude Session Dashboard](https://github.com/arkansas-river-holdings/claude-session-dashboard)
 
-Search earlier coding conversations by their message text. A phrase about time zones can lead you back to a design decision even if the session title has changed.
+Search Claude Code and OpenAI Codex conversations from Windows and WSL by message text, then resume a session in your terminal.
 
 ### [Image Studio](https://github.com/Beaulewis1977/image-studio)
 
